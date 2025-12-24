@@ -1,0 +1,17 @@
+{
+    "model_name": "densenet169",
+    "checkpoint_type": "best_acc",
+    "accuracy": 0.907258064516129,
+    "precision": 0.9285714285714286,
+    "recall": 0.8628318584070797,
+    "specificity": 0.9444444444444444,
+    "f1_score": 0.8944954128440367,
+    "roc_auc": 0.9776138970829236,
+    "confusion_matrix": {
+        "tn": 255,
+        "fp": 15,
+        "fn": 31,
+        "tp": 195
+    },
+    "timestamp": "2025-12-24 20:40:24"
+}

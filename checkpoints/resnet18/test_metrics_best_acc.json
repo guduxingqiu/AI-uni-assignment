@@ -1,0 +1,17 @@
+{
+    "model_name": "resnet18",
+    "checkpoint_type": "best_acc",
+    "accuracy": 0.8810483870967742,
+    "precision": 0.8957345971563981,
+    "recall": 0.8362831858407079,
+    "specificity": 0.9185185185185185,
+    "f1_score": 0.8649885583524027,
+    "roc_auc": 0.9557358243198952,
+    "confusion_matrix": {
+        "tn": 248,
+        "fp": 22,
+        "fn": 37,
+        "tp": 189
+    },
+    "timestamp": "2025-12-24 09:14:15"
+}

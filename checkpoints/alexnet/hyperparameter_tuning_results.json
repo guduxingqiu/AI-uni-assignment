@@ -1,0 +1,35 @@
+{
+    "best_learning_rate": 0.0001,
+    "learning_rates_tested": [
+        0.001,
+        0.0001,
+        1e-05
+    ],
+    "tuning_epochs_per_lr": 10,
+    "results": {
+        "0.001": {
+            "final_val_loss": 0.5006251122787414,
+            "best_val_loss": 0.45270908868264575,
+            "avg_val_loss": 0.5258459848859961,
+            "final_val_acc": 0.7995951417004049,
+            "final_val_recall": 0.7098214285714286,
+            "final_val_precision": 0.8238341968911918
+        },
+        "0.0001": {
+            "final_val_loss": 0.3537982616588654,
+            "best_val_loss": 0.3537982616588654,
+            "avg_val_loss": 0.4525494984407657,
+            "final_val_acc": 0.8421052631578947,
+            "final_val_recall": 0.8839285714285714,
+            "final_val_precision": 0.792
+        },
+        "1e-05": {
+            "final_val_loss": 0.36710329251250756,
+            "best_val_loss": 0.36710329251250756,
+            "avg_val_loss": 0.42087086236428634,
+            "final_val_acc": 0.8259109311740891,
+            "final_val_recall": 0.84375,
+            "final_val_precision": 0.7875
+        }
+    }
+}

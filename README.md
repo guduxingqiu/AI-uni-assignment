@@ -1,0 +1,1 @@
+dataset using: https://www.kaggle.com/datasets/fanconic/skin-cancer-malignant-vs-benign?select=train

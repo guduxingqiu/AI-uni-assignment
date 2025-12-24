@@ -1,0 +1,17 @@
+{
+    "model_name": "vgg19",
+    "checkpoint_type": "best_acc",
+    "accuracy": 0.8548387096774194,
+    "precision": 0.8632075471698113,
+    "recall": 0.8097345132743363,
+    "specificity": 0.8925925925925926,
+    "f1_score": 0.8356164383561644,
+    "roc_auc": 0.9421173385775156,
+    "confusion_matrix": {
+        "tn": 241,
+        "fp": 29,
+        "fn": 43,
+        "tp": 183
+    },
+    "timestamp": "2025-12-24 09:18:15"
+}

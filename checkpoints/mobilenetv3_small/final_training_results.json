@@ -1,0 +1,9 @@
+{
+    "best_learning_rate": 0.0001,
+    "best_val_accuracy": 0.8481781376518218,
+    "best_val_loss": 0.32550503536757186,
+    "best_val_recall": 0.9151785714285714,
+    "total_epochs": 30,
+    "early_stopped": false,
+    "final_epoch": 30
+}

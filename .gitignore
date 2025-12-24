@@ -1,0 +1,28 @@
+# 1. 【核心】忽略所有文件
+*
+
+# 2. 【例外】别忽略规则文件自己
+!/.gitignore
+
+# 3. 【例外】根目录下的文件
+!README.md
+!requirements.txt
+# 这一行就可以代替你下面那一长串 !train_xxx.py
+!*.py 
+
+# 4. 【关键步骤】必须先给文件夹“开门”，Git 才能进去找文件！
+!checkpoints/
+!checkpoints/*/
+!checkpoints/*/plots/
+
+# 5. 【智能例外】直接用通配符匹配所有模型文件夹里的特定文件
+# (这几行代替了你原来写的那几十行)
+
+# 允许所有模型文件夹下的 plots 文件夹及其内容
+!checkpoints/*/plots/**
+
+# 允许所有模型文件夹下的 json 结果文件
+!checkpoints/*/*.json
+
+# 允许你特别提到的 training_history
+!checkpoints/**/training_history.json

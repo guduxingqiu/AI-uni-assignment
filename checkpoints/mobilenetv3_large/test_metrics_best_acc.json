@@ -1,0 +1,17 @@
+{
+    "model_name": "mobilenetv3_large",
+    "checkpoint_type": "best_acc",
+    "accuracy": 0.8346774193548387,
+    "precision": 0.8,
+    "recall": 0.8495575221238938,
+    "specificity": 0.8222222222222222,
+    "f1_score": 0.8240343347639485,
+    "roc_auc": 0.9237299246148803,
+    "confusion_matrix": {
+        "tn": 222,
+        "fp": 48,
+        "fn": 34,
+        "tp": 192
+    },
+    "timestamp": "2025-12-24 09:12:30"
+}
